@@ -67,11 +67,21 @@
         
     }
 
-    for(let i=1;i<5;i++){
+    for(let i=0;i<5;i++){
         hC=getHumanChoice();
         cC=getComputerChoice();
 
         playRound(hC,cC);
+    }
+
+
+    if(humanScore>computerScore){
+        console.log("U win!!!");
+
+    }
+
+    else{
+        console.log("You Lose!!!!!");
     }
 
     
